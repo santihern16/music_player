@@ -1,0 +1,8 @@
+[package]
+name = "music_player"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.23"
+rodio = { version = "0.19", features = ["symphonia-all"] }
